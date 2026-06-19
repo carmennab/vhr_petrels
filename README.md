@@ -3,7 +3,8 @@
 ### "Detecting burrowing seabirds using the spectral signature of guano-fertilised vegetation" - Nab et al. (in prep)
 
 ## Data
-The orthorectification code is available from \url{https://github.com/antarctica/wfsai}. The WorldView satellite imagery is available for purchase directly from Maxar Technologies.
+The orthorectification code is available from https://github.com/antarctica/wfsai.
+The WorldView satellite imagery is available for purchase directly from Maxar Technologies.
 
 ## Notebooks
 
