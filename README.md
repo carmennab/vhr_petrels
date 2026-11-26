@@ -1,6 +1,6 @@
 ### Code and data repository for:
 
-### "Detecting burrowing seabirds using the spectral signature of guano-fertilised vegetation" - Nab et al. (in prep)
+### "Satellite detection of burrowing seabirds through the spectral signature of fertilized vegetation" - Nab et al. (2027)
 
 ## Data
 The orthorectification code is available from https://github.com/antarctica/wfsai.
